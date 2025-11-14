@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+librosa
+soundfile
+torch
+torchaudio
+openai-whisper
+numpy
+scipy
+scikit-learn
+websockets
+python-json-logger
